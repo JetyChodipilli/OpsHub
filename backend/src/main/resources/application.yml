@@ -13,3 +13,12 @@ spring:
     enabled: true
 server:
   port: ${PORT:8080}
+opshub:
+  bootstrap:
+    system_admin:
+      email: ${OPSHUB_BOOTSTRAP_SYSTEM_ADMIN_EMAIL}
+      password: ${OPSHUB_BOOTSTRAP_SYSTEM_ADMIN_PASSWORD}
+    ceo:
+      email: ${OPSHUB_BOOTSTRAP_CEO_EMAIL}
+      password: ${OPSHUB_BOOTSTRAP_CEO_PASSWORD}
+
